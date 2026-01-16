@@ -1,0 +1,53 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <meta charset='utf-8'> 
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'> 
+    <title>تواصل معنا</title> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"  
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="  
+    crossorigin="anonymous" referrerpolicy="no-referrer" /> 
+    <meta name='viewport' content='width=device-width, initial-scale=1'> 
+    <link rel='stylesheet' type='text/css' media='screen' href='css/about.css'> 
+    <script src='main.js'></script> 
+</head> 
+<body id="body-about"> 
+    <div class="contact-container"> 
+        <h2>تواصل معنا</h2> 
+        <form action=""> 
+            <!--person Name--> 
+            <label for="Name">الاسم الرباعي:</label> 
+            <input type="text" name="name" required class="txt-name"> 
+            <!--person email--> 
+            <label for="email">البريد الإلكنروني:</label> 
+            <input type="email" required class="txt-email"> 
+        <!--gender--> 
+        <label>الجنس:</label> 
+        <div class="radio-group"> 
+            <input type="radio" name="gender" value="انثى"> 
+            <label> انثى </label> 
+            <input type="radio" name="gender" value="ذكر"> 
+            <label> ذكر </label> 
+        </div> 
+        <!--Interests--> 
+        <label> ما المواضيع التي تهتم بها؟؟ </label> 
+        <div class="checbox-group"> 
+            <input type="checkbox" name="interest" value="السفر"> 
+            <label for="travel">السفر</label> 
+            <input type="checkbox" name="interest" value="الطعام"> 
+            <label for="food">الطعام</label> 
+            <input type="checkbox" name="interest" value="الثقافة"> 
+            <label for="culture">الثقافة</label> 
+        <!--message--> 
+        <label for="message">الرسالة:</label> 
+        <textarea name="message" id="message" rows="5" required class="txt-area"></textarea> 
+        <!--Transmitter button--> 
+        <button type="submit" class="btn-send"> ارسال </button> 
+        </div> 
+        </form> 
+    </div> 
+    <div class="Home"> 
+        <a href="index.html"><i class="fa-solid fa-house"></i></a> 
+    </div>
+</body> 
+</html>   
